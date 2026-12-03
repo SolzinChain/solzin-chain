@@ -1,0 +1,25 @@
+/target
+
+# Local blockchain data
+solzin-chain.dat
+solzin-chain.dat.bak
+
+# Backup files
+*.bak
+
+# Local wallets, keys, and blockchain data
+*.dat
+*.dat.bak
+
+# Local source backups
+*.pre_*
+*.pre-*
+*.backup
+*.tests-backup
+*.validation-backup
+
+# Accidental local artifact
+
+src_backup/
+
+*.bak2
